@@ -1,0 +1,155 @@
+worker_id,name,trade,area,rating,jobs_done,price_level,reliability,available
+1,Grace Otieno,plumber,Ngara,3.7,133,3,0.6,True
+2,Peter Hassan,plumber,Roysambu,3.3,56,1,0.78,True
+3,Kevin Auma,plumber,Karen,4.5,251,2,0.82,False
+4,John Mwangi,plumber,Ngara,4.0,166,1,0.98,True
+5,Peter Omondi,plumber,Umoja,3.8,206,2,0.91,True
+6,Grace Omondi,plumber,Umoja,4.2,497,3,0.95,True
+7,Kevin Auma,plumber,Umoja,3.3,136,2,0.99,False
+8,Grace Omondi,electrician,Kibera,4.0,500,1,0.72,True
+9,Dennis Auma,electrician,Karen,4.4,365,1,0.79,True
+10,Paul Omondi,electrician,Kibera,5.0,383,3,0.65,True
+11,Mary Achieng,electrician,Kasarani,4.6,240,1,0.64,False
+12,Samuel Achieng,electrician,Karen,4.1,530,3,0.76,True
+13,Aisha Auma,electrician,South B,4.2,448,2,0.95,True
+14,Aisha Mwangi,electrician,South B,4.1,453,1,0.62,True
+15,Esther Hassan,mason,Umoja,3.9,357,2,0.79,False
+16,John Kiprop,mason,Ngara,3.4,530,2,0.9,True
+17,Ann Omondi,mason,Westlands,4.0,572,3,0.67,True
+18,Faith Cheruiyot,mason,Umoja,4.8,179,3,0.78,True
+19,Joy Mwangi,mason,South B,4.9,553,1,0.82,True
+20,Grace Njeri,mason,Ruaka,3.8,34,3,0.98,True
+21,Lydia Wanjiru,mason,Ruaka,4.2,75,3,0.76,True
+22,Dennis Cheruiyot,painter,Kilimani,4.0,127,3,0.89,True
+23,Ann Omondi,painter,Karen,4.4,262,3,0.75,True
+24,Peter Njeri,painter,Kasarani,4.3,138,1,0.55,True
+25,Mary Achieng,painter,Umoja,4.8,515,1,0.78,True
+26,Lydia Achieng,painter,South B,3.4,561,3,0.81,True
+27,Lydia Omondi,painter,Embakasi,3.4,395,2,0.74,True
+28,Mary Kiprop,painter,Karen,5.0,59,2,0.88,False
+29,Grace Achieng,welder,Embakasi,3.5,269,2,0.63,True
+30,Peter Mutua,welder,Ruaka,4.8,330,1,0.84,True
+31,John Wanjiru,welder,Ruaka,4.7,99,2,0.77,False
+32,Mary Mwangi,welder,Roysambu,3.2,234,2,0.68,True
+33,Lydia Mwangi,welder,Embakasi,3.7,581,3,0.88,True
+34,Samuel Otieno,welder,Kasarani,4.3,301,3,0.62,False
+35,Peter Mwangi,welder,Umoja,4.3,405,1,0.73,False
+36,Aisha Hassan,carpenter,Kilimani,3.3,49,3,0.81,True
+37,Dennis Achieng,carpenter,Karen,4.5,143,2,0.61,True
+38,Paul Njeri,carpenter,Ruaka,4.9,5,3,1.0,False
+39,Peter Cheruiyot,carpenter,Embakasi,4.1,79,2,0.95,False
+40,Joy Kamau,carpenter,Westlands,4.0,325,2,0.83,False
+41,John Kiprop,carpenter,South B,3.7,398,1,0.67,False
+42,Brian Kamau,carpenter,Kibera,4.3,430,1,0.86,False
+43,Lydia Kamau,cleaner,Kasarani,3.4,254,2,0.57,True
+44,Brian Kiprop,cleaner,Kibera,3.5,265,3,0.74,True
+45,Peter Auma,cleaner,Westlands,4.2,500,3,0.8,True
+46,Mary Kamau,cleaner,Donholm,4.8,477,1,0.95,True
+47,Aisha Kiprop,cleaner,Umoja,3.8,335,2,0.99,True
+48,Aisha Mwangi,cleaner,Ruaka,4.7,528,1,0.63,False
+49,Esther Kiprop,cleaner,Ngara,4.7,160,3,0.6,False
+50,Lydia Achieng,driver,Embakasi,4.7,276,2,0.92,False
+51,Aisha Otieno,driver,Karen,3.5,196,1,0.99,True
+52,Mike Kiprop,driver,South B,3.8,16,2,0.63,False
+53,Dennis Otieno,driver,Umoja,4.3,207,2,0.75,False
+54,Grace Omondi,driver,Kilimani,3.5,26,2,0.55,False
+55,Kevin Njeri,driver,Roysambu,3.3,398,2,0.83,True
+56,Grace Auma,driver,Kibera,4.1,400,2,0.73,True
+57,Brian Achieng,mechanic,Roysambu,4.4,227,3,0.96,True
+58,Ann Omondi,mechanic,South B,4.7,182,1,0.74,True
+59,Samuel Mutua,mechanic,Kahawa,4.0,128,2,0.91,False
+60,Faith Kiprop,mechanic,Umoja,3.7,398,3,0.7,False
+61,Aisha Kiprop,mechanic,Kibera,3.6,119,1,0.57,False
+62,Peter Mutua,mechanic,Roysambu,4.8,345,3,0.86,True
+63,Aisha Mwangi,mechanic,Karen,4.4,535,1,0.9,True
+64,Paul Otieno,beautician,South B,3.6,509,2,0.61,True
+65,Samuel Mutua,beautician,Kilimani,4.7,535,2,0.92,True
+66,Faith Auma,beautician,Kahawa,4.0,451,3,0.67,False
+67,Lydia Kiprop,beautician,Embakasi,3.7,46,2,0.66,True
+68,Peter Mwangi,beautician,Westlands,3.6,416,3,0.65,True
+69,Samuel Cheruiyot,beautician,Kahawa,3.9,124,2,0.73,False
+70,John Hassan,beautician,Roysambu,4.1,565,2,0.89,False
+71,Esther Cheruiyot,chef,Ngara,4.5,479,1,0.77,True
+72,Lydia Otieno,chef,Roysambu,3.8,407,2,0.88,False
+73,Brian Hassan,chef,South B,3.2,236,3,0.85,True
+74,Esther Mwangi,chef,Kahawa,3.5,156,2,0.65,True
+75,Mike Kamau,chef,Ruaka,4.9,252,1,0.76,True
+76,Mary Njeri,chef,Embakasi,4.4,468,3,0.57,True
+77,Aisha Achieng,chef,Kasarani,4.3,143,2,0.85,True
+78,Kevin Mutua,gardener,Ngara,3.7,221,3,0.82,True
+79,Grace Mwangi,gardener,Kibera,3.4,15,2,0.81,False
+80,Mike Omondi,gardener,Ngara,3.6,355,3,0.66,True
+81,Ann Kiprop,gardener,Kilimani,4.6,477,3,0.9,True
+82,Esther Kiprop,gardener,Donholm,3.3,388,1,0.93,False
+83,Grace Omondi,gardener,Donholm,4.3,497,3,0.62,True
+84,Dennis Hassan,gardener,Ruaka,4.9,464,2,0.75,True
+85,Dennis Njeri,tutor,Embakasi,4.7,51,2,0.66,True
+86,Mike Njeri,tutor,Kasarani,4.1,195,2,0.65,False
+87,Samuel Kamau,tutor,Kilimani,4.5,165,1,0.78,True
+88,Aisha Auma,tutor,Roysambu,4.1,454,3,0.76,True
+89,Paul Otieno,tutor,Umoja,3.7,242,1,0.69,True
+90,Lydia Cheruiyot,tutor,South B,3.8,597,3,0.7,True
+91,Dennis Kamau,tutor,Kibera,3.6,432,2,0.6,True
+92,Faith Achieng,nanny,Embakasi,4.5,165,3,0.99,True
+93,Ann Wanjiru,nanny,Embakasi,3.7,216,2,0.56,True
+94,Dennis Otieno,nanny,Kasarani,4.2,418,1,0.84,False
+95,Grace Otieno,nanny,Kilimani,3.7,287,2,0.63,True
+96,Lydia Wanjiru,nanny,Umoja,3.9,44,3,0.86,True
+97,Ann Wanjiru,nanny,Embakasi,3.4,458,3,0.82,True
+98,Mike Mutua,nanny,Kahawa,3.7,353,2,0.69,True
+99,Grace Achieng,security_guard,Karen,3.6,396,1,0.66,True
+100,Faith Otieno,security_guard,Roysambu,4.0,356,2,0.56,True
+101,Ann Auma,security_guard,Kahawa,3.3,140,2,0.9,True
+102,Kevin Omondi,security_guard,Umoja,4.2,388,2,0.92,True
+103,Faith Kamau,security_guard,Kilimani,4.5,341,2,0.75,True
+104,Ann Auma,security_guard,Roysambu,4.9,300,2,0.75,True
+105,Esther Auma,security_guard,Donholm,4.3,15,1,0.98,False
+106,John Kiprop,pest_control,Kibera,4.2,457,1,0.76,True
+107,Dennis Mwangi,pest_control,Kilimani,4.0,488,1,0.76,True
+108,Samuel Kiprop,pest_control,Umoja,4.7,197,3,0.77,True
+109,Mike Cheruiyot,pest_control,Kasarani,4.0,188,2,0.6,False
+110,John Kiprop,pest_control,South B,4.0,32,3,0.71,False
+111,Paul Otieno,pest_control,Embakasi,3.7,78,2,0.75,True
+112,Grace Otieno,pest_control,Karen,4.3,143,1,0.69,True
+113,Esther Wanjiru,locksmith,Embakasi,5.0,547,2,0.98,True
+114,Brian Mutua,locksmith,Ngara,3.7,423,2,0.93,False
+115,Aisha Mutua,locksmith,South B,3.5,114,3,0.78,False
+116,Peter Kamau,locksmith,Ruaka,4.6,248,3,0.67,True
+117,Ann Hassan,locksmith,Kilimani,5.0,293,1,0.75,True
+118,Samuel Cheruiyot,locksmith,Ruaka,4.2,273,2,0.94,False
+119,Aisha Hassan,locksmith,Roysambu,3.6,465,1,0.69,True
+120,Mike Omondi,mover,Karen,4.6,391,1,0.77,True
+121,Samuel Wanjiru,mover,Kahawa,3.4,546,1,0.88,True
+122,Brian Wanjiru,mover,Kahawa,4.6,159,3,0.86,True
+123,Samuel Kiprop,mover,South B,3.9,189,3,0.95,True
+124,Mary Hassan,mover,Umoja,3.6,410,2,1.0,True
+125,Esther Wanjiru,mover,Ruaka,4.3,523,2,0.62,True
+126,John Otieno,mover,Donholm,4.6,176,2,0.74,True
+127,Esther Hassan,photographer,Karen,4.6,101,1,0.82,True
+128,Aisha Mutua,photographer,Kilimani,3.5,276,2,0.76,True
+129,Paul Kamau,photographer,Karen,4.2,44,2,0.99,True
+130,Esther Auma,photographer,Kibera,4.0,181,2,0.93,True
+131,Mike Hassan,photographer,Donholm,4.2,595,2,0.56,False
+132,Mike Kamau,photographer,Kasarani,4.2,411,3,0.99,False
+133,Lydia Kamau,photographer,Ruaka,4.6,364,2,0.65,True
+134,Dennis Kiprop,tailor,Ruaka,4.5,395,1,0.83,False
+135,Mary Kamau,tailor,Ruaka,4.0,347,3,0.61,False
+136,Samuel Auma,tailor,Roysambu,3.5,79,3,0.94,True
+137,Dennis Mwangi,tailor,Kibera,4.8,566,2,0.89,True
+138,Grace Mutua,tailor,Umoja,3.5,579,3,0.88,False
+139,Joy Wanjiru,tailor,Ruaka,3.9,158,1,0.75,True
+140,Dennis Hassan,tailor,Roysambu,4.7,564,1,0.85,True
+141,Samuel Hassan,appliance_repair,Embakasi,4.4,381,2,0.96,True
+142,Esther Wanjiru,appliance_repair,Westlands,3.3,22,2,0.6,True
+143,Brian Omondi,appliance_repair,Kahawa,3.9,569,3,0.98,True
+144,Brian Omondi,appliance_repair,Karen,3.4,293,2,0.97,True
+145,Joy Achieng,appliance_repair,Kahawa,4.0,141,2,0.59,True
+146,Joy Otieno,appliance_repair,Roysambu,3.7,580,2,0.59,True
+147,John Otieno,appliance_repair,Ruaka,3.8,593,3,0.64,False
+148,Kevin Hassan,computer_technician,Embakasi,4.7,139,1,0.9,True
+149,Dennis Mwangi,computer_technician,Westlands,4.2,479,1,0.85,True
+150,John Njeri,computer_technician,Ruaka,4.6,353,1,0.63,True
+151,Esther Cheruiyot,computer_technician,Umoja,4.5,285,2,0.78,True
+152,Aisha Hassan,computer_technician,Kasarani,4.5,545,3,0.78,True
+153,John Otieno,computer_technician,Kahawa,4.7,255,1,0.77,False
+154,Peter Wanjiru,computer_technician,Donholm,4.3,39,2,0.83,True

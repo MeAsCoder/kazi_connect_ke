@@ -1,0 +1,31 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.out/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.sql
+*.bak
+
+# IDE
+.vscode/
+.idea/
